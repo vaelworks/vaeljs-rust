@@ -273,7 +273,7 @@ zstd = { version = "0.14.5", default-features = false }
 # archives. Apache-2.0, zero C/cc deps; `default-features = false` keeps the
 # optional `optimization` (unsafe/assembly) feature off. `encoder` is required
 # for streaming `XzWriter`; `xz` + `std` provide `XzReader`/`XzWriter`.
-lzma-rust2 = { version = "0.26.1", default-features = false, features = ["std", "xz", "encoder"] }
+lzma-rust2 = { version = "0.27.0", default-features = false, features = ["std", "xz", "encoder"] }
 # Pure-Rust bzip2 for `.tar.bz2` / `.tar.bz` / `.tbz2` / `.tbz` archives.
 # In `bzip2` 0.6.1 the default feature is exactly `dep:libbz2-rs-sys` — the
 # Trifecta Tech Foundation pure-Rust port (zero C/cc) — while the C
